@@ -22,6 +22,11 @@ Aiming for 1.21.10 as initial version
 * [Spark](https://modrinth.com/mod/spark)
 * [View Distance Fix](https://modrinth.com/mod/view-distance-fix)
 * [Bobby](https://modrinth.com/mod/bobby)
+* [Lighty](https://modrinth.com/mod/lighty)
+* [Lightmatica](https://modrinth.com/mod/litematica)
+* [Shulker Tooltip](https://modrinth.com/mod/shulkerboxtooltip)
+* [Apple Skin](https://modrinth.com/mod/appleskin)
+* [Freecam](https://modrinth.com/mod/freecam)
 
 
 ### Reference
