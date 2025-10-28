@@ -8,4 +8,24 @@ Aiming for 1.21.10 as initial version
 
 ### Mods Considering
 
+* [Simple Voice Chat](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat)
+* [Audio Player](https://www.curseforge.com/minecraft/mc-mods/audioplayer)
 * [Client Sort](https://www.curseforge.com/minecraft/mc-mods/clientsort)
+* [Vanilla Tweaks](https://vanillatweaks.net/picker/datapacks/)
+  * Hermicraft Specific List Found [Here](https://www.reddit.com/r/HermitCraft/comments/1ahuli4/hermitcraft_s10_world_info/)
+* [Carpet](https://www.curseforge.com/minecraft/mc-mods/carpet)
+* [Coord Finder](https://modrinth.com/mod/coord-finder)
+* [Inhabitor](https://modrinth.com/mod/inhabitor)
+* [Enhanced Groups](https://modrinth.com/mod/enhanced-groups)
+* [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium)
+* [Shulker+](https://modrinth.com/mod/shulker+)
+* [Spark](https://modrinth.com/mod/spark)
+* [View Distance Fix](https://modrinth.com/mod/view-distance-fix)
+
+
+### Reference
+
+* [The Perfect "Vanilla" Minecraft Setup](https://www.youtube.com/watch?v=pTc09RtJRZY)
+
+
+
