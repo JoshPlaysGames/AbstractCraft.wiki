@@ -21,6 +21,7 @@ Aiming for 1.21.10 as initial version
 * [Shulker+](https://modrinth.com/mod/shulker+)
 * [Spark](https://modrinth.com/mod/spark)
 * [View Distance Fix](https://modrinth.com/mod/view-distance-fix)
+* [Bobby](https://modrinth.com/mod/bobby)
 
 
 ### Reference
