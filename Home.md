@@ -27,6 +27,8 @@ Aiming for 1.21.10 as initial version
 * [Shulker Tooltip](https://modrinth.com/mod/shulkerboxtooltip)
 * [Apple Skin](https://modrinth.com/mod/appleskin)
 * [Freecam](https://modrinth.com/mod/freecam)
+* [Keep Some Inventory](https://modrinth.com/datapack/keep-some-inventory)
+* [Trade Cycling](https://modrinth.com/mod/trade-cycling)
 
 
 ### Reference
